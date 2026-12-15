@@ -52,7 +52,3 @@ The physical model organizes **14 tables** across **3 functional schemas** (`ref
 1. Open a **Microsoft SQL Server** instance (local, Docker, or GitHub Codespaces).
 2. Load and execute `sql/BD26_GrupoAN_P3.sql`.
 3. The script recreates the `projeto` database, creates schemas, tables, and programmable objects, loads sample data, and runs verification queries.
-
----
-
-*Academic project developed for the Databases course at Universidade Lusófona.*
