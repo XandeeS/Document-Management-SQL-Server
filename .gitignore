@@ -1,0 +1,9 @@
+# Operating System and Editors
+.DS_Store
+Thumbs.db
+.vscode/
+
+# SQL Server temporary and backup files
+*.ldf
+*.mdf
+*.bak
