@@ -4,7 +4,7 @@ A relational database that keeps track of an organization's documents, such as i
 
 **Authors:** Alexandre Sousa and Pedro Nora
 
-![Physical data model](diagrams/Modelo_Fisico_drawio.jpg)
+![Physical data model](diagrams/Modelo_Fisico_drawio.png)
 
 ---
 
@@ -35,12 +35,12 @@ The physical model organizes **14 tables** across **3 functional schemas** (`ref
 
 ```text
 ├── diagrams/
-│   ├── ER_Chen_drawio.jpg           # Entity-Relationship Diagram (Chen notation)
-│   └── Modelo_Fisico_drawio.jpg     # Physical data model
+│   ├── ER_Chen_drawio.png           # Entity-Relationship Diagram (Chen notation)
+│   └── Modelo_Fisico_drawio.png     # Physical data model
 ├── docs/
-│   └── Identificacao_entidades.pdf  # Entity definitions and modeling notes (in Portuguese)
+│   └── Identificação_entidades.pdf  # Entity definitions and modeling notes (in Portuguese)
 ├── sql/
-│   └── BD26_GrupoAN_P3.sql          # Complete T-SQL script (schema, seed data, objects, and tests)
+│   └── document_management.sql      # Complete T-SQL script (schema, seed data, objects, and tests)
 ├── .gitignore
 └── README.md
 ```
@@ -50,7 +50,7 @@ The physical model organizes **14 tables** across **3 functional schemas** (`ref
 ## How to Run
 
 1. Open a **Microsoft SQL Server** instance (local, Docker, or GitHub Codespaces).
-2. Load and execute `sql/BD26_GrupoAN_P3.sql`.
+2. Load and execute `sql/document_management.sql`.
 3. The script recreates the `projeto` database, creates schemas, tables, and programmable objects, loads sample data, and runs verification queries.
 
 > **Warning:** the script drops and recreates any existing database named `projeto`.
